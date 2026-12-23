@@ -1,0 +1,27 @@
+[package]
+name = "uade-rs"
+version = "3.5.0"
+edition = "2021"
+rust-version = "1.80"
+description = "Amiga music player: a Rust rewrite of UADE (Unix Amiga Delitracker Emulator)"
+license = "GPL-2.0-or-later"
+
+[[bin]]
+name = "uade123"
+path = "src/main.rs"
+
+[dependencies]
+
+[features]
+# 68020 execution trace (debugging only).
+trace = []
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1
+strip = true
+
+[profile.dev]
+opt-level = 1
+overflow-checks = false

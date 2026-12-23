@@ -1,0 +1,22 @@
+ACTION KEYS FOR INTERACTIVE MODE:
+ [0-9]         Change subsong
+ CURSORS       Cursors left and right seek 10 seconds.
+               Cursors down and up seek 1 minute.
+ '<'           Previous song
+ '.'           Seek 10 seconds forward (same as cursor right)
+ 'b'           Next subsong
+ 'c', SPACE    Pause
+ 'f'           Toggle filter (takes filter control away from eagleplayer)
+ 'g'           Toggle gain effect
+ 'h'           Print this list
+ 'H'           Toggle headphones effect
+ 'i'           Print module info
+ 'I'           Print hex dump of head of module
+ RETURN, '>'   Next song
+ 'p'           Toggle postprocessing effects
+ 'P'           Toggle panning effect. Default value is 0.7.
+ 'q'           Quit
+ 's'           Toggle between random and linear play
+ 'v'           Toggle verbose mode
+ 'x'           Restart current subsong
+ 'z'           Previous subsong
